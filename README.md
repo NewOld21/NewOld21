@@ -1,106 +1,182 @@
-<div align= "header">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&text=SeHeon's%20GitHub&animation=fadeIn&fontColor=ffffff&fontSize=70" />
-    </div>
-
-    
-
 <div align="center">
-
-# 👋 Hi, I’m **SeHeon Kim**
-### Full-Stack Developer | Scalable Systems & Clean Architecture
-
-문제를 구조로 풀고,  
-트래픽과 복잡도를 견딜 수 있는 시스템을 설계하는 개발자입니다.
-
+  <img src="./assets/system-header.svg" width="100%" alt="SeHeon Kim — Backend Engineering and AI Agents" />
 </div>
 
----
-
-## 🏅 Activity & Stats
+<p align="center">
+  <a href="https://velog.io/@shk0221/posts"><img src="https://img.shields.io/badge/Tech_Blog-14243A?style=for-the-badge&logo=velog&logoColor=7DE3CE" alt="Tech Blog" /></a>
+  <a href="https://github.com/NewOld21"><img src="https://img.shields.io/badge/GitHub-14243A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+  <a href="https://solved.ac/new01d"><img src="https://img.shields.io/badge/Solved.ac-14243A?style=for-the-badge&logoColor=white" alt="Solved.ac" /></a>
+</p>
 
 <div align="center">
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=new01d)](https://solved.ac/new01d)
-
-
+  <b>안녕하세요, 개발자 김세헌입니다.</b>
+  
+  문제의 원인을 파악하고, 기술적 대안을 비교하며<br/>
+  구현한 결과를 검증하는 개발을 추구합니다.
 </div>
 
----
+<br/>
 
-## 🧑‍💻 About Me
+## 💻 About Me
 
-- 🔭 **WaveFlow** 프로젝트에서 실시간 데이터 흐름 기반 웹 서비스 개발  
-- 🌱 **분산 시스템, 성능 최적화, 이벤트 기반 아키텍처** 학습 중  
-- 💬 **Full-Stack / DB 튜닝** 주제로 이야기하는 걸 좋아합니다  
-- ⚡ 알고리즘 문제 풀이(Baekjoon)를 통해 문제 해결 감각을 꾸준히 유지 중
+> **문제를 이해하고, 시스템을 설계하고, 결과를 검증합니다.**
 
----
+백엔드 개발을 중심으로 분산 시스템의 데이터 정합성과 안정성을 고민합니다.  
+최근에는 외부 API, LLM, 데이터베이스를 연결하는 AI Agent와 RAG 서비스를 개발하고 있습니다.
 
-## 🪪 Certification
+### How I Work
 
-- 정보처리기사
+| Focus | How I Work |
+| :--- | :--- |
+| 🧩 **System Design** | 서비스 간 책임과 데이터 흐름을 정의하고, 기술 선택의 근거를 고민합니다. |
+| 🔄 **Data Consistency** | 동시 요청과 분산 환경에서 데이터의 정합성을 유지하는 방법을 설계합니다. |
+| ⚡ **Performance** | 부하 테스트와 응답 시간 측정을 통해 병목과 개선 효과를 확인합니다. |
+| 🤖 **AI Agents** | 외부 Tool, 상태 관리, 계획 재수립을 활용해 사용자 요구를 처리합니다. |
+| 🔍 **AI-assisted Development** | 요구사항 분석부터 설계·구현·검증까지 AI를 활용하되 결과를 직접 확인합니다. |
+
+<br/>
+
+## 🚀 Core Projects
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://github.com/ProfectProject/popcorn_msa"><img src="./assets/project-popcorn.svg" width="100%" alt="PopCorn — Distributed System, p95 953ms to 24ms" /></a></td>
+    <td width="33%" align="center"><a href="https://github.com/BBZJUN/KCCI"><img src="./assets/project-jobdori.svg" width="100%" alt="Jobdori — AI Hackathon, 41 of 41 stages correctly extracted" /></a></td>
+    <td width="33%" align="center"><a href="https://github.com/NewOld21/bagtrekking"><img src="./assets/project-bagtrekking.svg" width="100%" alt="bagtrekking — AI Agent, 5 scenarios" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/ProfectProject/popcorn_msa">PopCorn</a></b><br/><sub>예약·주문 MSA 플랫폼</sub></td>
+    <td align="center"><b><a href="https://github.com/BBZJUN/KCCI">잡도리</a></b><br/><sub>AI 기반 채용 일정 관리 서비스<br/>🏆 대한상공회의소 해커톤 우수상</sub></td>
+    <td align="center"><b><a href="https://github.com/NewOld21/bagtrekking">bag트레킹</a></b><br/><sub>등산 일정 AI Agent · 개인 개발</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🍿 PopCorn — 분산 시스템 및 동시성 제어</b></summary>
+
+- Redis Lua를 활용한 재고·예약 원자적 선점
+- Kafka 기반 Saga, 보상 트랜잭션 및 Outbox + CDC 이벤트 발행
+- CQRS 조회 모델 및 이벤트 멱등 처리
+- 100 VUs 부하 테스트에서 p95 응답 시간 953ms → 24ms 개선
+
+</details>
+
+<details>
+<summary><b>🏆 잡도리 — AI 정보 추출과 비교 검증</b></summary>
+
+- 채용 공고 및 안내문에서 전형 일정 추출, 분류 및 캘린더 통합 관리
+- Gemini API와 Structured Output 활용
+- *자체 구성한 비정형 공고 10건의 전형 41개에서 규칙 기반 0개, AI 기반 41개 정확 추출(팀 실험 결과)*
+
+</details>
+
+<details>
+<summary><b>🏔️ bag트레킹 — 외부 Tool 연계와 계획 재수립</b></summary>
+
+- LangGraph 기반 AI Agent 및 FastAPI·Vue.js 서비스 1인 개발
+- 산림청·기상청·지도 API 연계
+- 사용자 조건, 기상·통제 정보에 따른 계획 생성 및 재수립
+- 5개 시나리오 기반 동작 검증
+
+</details>
+
+<br/>
+
+## 🧰 More Projects
+
+| Project | What I Built |
+| :--- | :--- |
+| 🏠 **[Naisa](https://github.com/Naisa-space/naisa)** | 이사 준비 협업 플랫폼 · OAuth2 인증·인가, 프로젝트 관리, 견적 비교 및 AI 기능 확장 |
+| 💍 **[MAIRRY](https://github.com/SSA-FARI/MAIRRY)** | AI 웨딩 금융 서비스 · 계약서와 웨딩 플랜 데이터 연계, 미지급 금액 집계 |
+| 🌊 **[WaveFlow](https://github.com/Team-Honey-Badgers/RealWaveFlow)** | 음악 협업 플랫폼 · 파일 버전 관리 및 승인 워크플로 |
+| 🖥️ **PintOS** | C 기반 OS 기능 구현 · Priority Donation, Alarm Clock, System Call, Lazy Loading |
+| 📚 **CS-AS** | CS 학습 서비스 · RAG 기반 질의응답과 출처 인용, 퀴즈·채점 및 증분 인덱싱 |
+
+<br/>
+
+## 🎛️ Core Skillset
+
+<div align="center">
+  <img src="./assets/skill-keycaps.svg" width="100%" alt="Core skills: Java, Spring, Python, LangGraph, Redis, Kafka" />
+</div>
+
+<details>
+<summary><b>전체 기술 스택</b></summary>
+
+| Category | Stack |
+| :--- | :--- |
+| Languages | Java · Python · TypeScript · JavaScript · C |
+| Backend | Spring Boot · Spring Security · FastAPI · NestJS · Node.js |
+| AI | LangChain · LangGraph · Gemini · ChromaDB · RAG |
+| Database & Messaging | PostgreSQL · MySQL · SQLite · Redis · Kafka · Debezium |
+| Frontend | Vue.js · React · Next.js · Tailwind CSS |
+| Infrastructure | Docker · Kubernetes · AWS · Linux |
+| Test & Monitoring | k6 · Grafana · Prometheus |
+| AI Development | Codex · Cursor |
+
+</details>
+
+<br/>
+
+## 🏆 Awards & Experience
+
+| Date | Achievement |
+| :--- | :--- |
+| 2026.12 | 🏆 **2026 청년 CAREER FAIR AI 해커톤 우수상** · 대한상공회의소 |
+| 2023.08 | 국가우수장학금(이공계) · 한국장학재단 |
+
+**Certifications** 
+- 정보처리기사 
 - SQLD
 
----
+**Education**
 
-## 🛠 Tech Stack
+- **SSAFY** · 삼성청년SW·AI아카데미 (2026.07 ~ Present)
+- **KRAFTON Jungle** · 크래프톤 정글 8기 (2025.03 ~ 2025.07)
 
-### 🔤 Languages & Frontend
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<br/>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+## 🌱 Currently Exploring
 
----
+| Area | Exploring |
+| :--- | :--- |
+| Distributed Systems | Event-driven architecture · Data consistency · Fault tolerance |
+| AI Agent | Tool calling · State management · Replanning · Evaluation |
+| RAG | Retrieval quality · Grounded responses |
+| DevOps | Observability · Load testing · CI/CD |
 
-### ⚙️ Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+<br/>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+<details>
+<summary><b>개발하면서 자주 던지는 질문</b></summary>
 
----
+- 왜 이 기술이어야 하는가? 다른 대안과 비교했는가?
+- 요청이 동시에 들어오거나 일부 서비스가 실패해도 데이터가 일관적인가?
+- AI의 도구 호출 결과와 응답을 어떻게 검증할 수 있는가?
+- 팀원이 이해하고 유지보수할 수 있는 구조인가?
+- 개선의 효과를 테스트나 데이터로 확인했는가?
 
-### ☁️ Tools & Cloud
-![Amazon AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+</details>
 
----
+<br/>
 
-## 🚀 Featured Project
+## 📈 Activity
 
-### 🌊 WaveFlow
-> 실시간 데이터 흐름을 처리하는 확장 가능한 웹 서비스
+<div align="center">
+  <a href="https://solved.ac/new01d">
+    <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=new01d" alt="Solved.ac profile"/>
+  </a>
+  <br/>
+  <a href="https://github.com/NewOld21">GitHub contributions & repositories</a>
+</div>
 
-- 이벤트 기반 구조로 **확장성과 성능**을 고려한 설계
-- 프론트엔드부터 백엔드까지 End-to-End 구현
-- 트래픽 증가 상황을 가정한 구조적 설계 경험
-
-🔗 **Repository**  
-👉 https://github.com/Team-Honey-Badgers/RealWaveFlow
-
----
-
-## 📫 Contact
-
-[![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@shk0221/posts)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NewOld21)
-
----
+<br/>
 
 <div align="center">
 
-✨ **“Write code that survives traffic, change, and time.”** ✨
+### Understand. Design. Verify.
+
+문제를 그냥 넘기지 않고,<br/>
+더 안정적이고 이해하기 쉬운 시스템을 만들어갑니다.
 
 </div>
