@@ -109,10 +109,10 @@
 | Backend | Spring Boot · Spring Security · FastAPI · NestJS · Node.js |
 | AI | LangChain · LangGraph · Gemini · ChromaDB · RAG |
 | Database & Messaging | PostgreSQL · MySQL · SQLite · Redis · Kafka · Debezium |
-| Frontend | Vue.js · React · Next.js · Tailwind CSS |
-| Infrastructure | Docker · Kubernetes · AWS · Linux |
-| Test & Monitoring | k6 · Grafana · Prometheus |
-| AI Development | Codex · Cursor |
+| Frontend | Vue.js · React · Tailwind CSS |
+| Infrastructure | Docker · AWS |
+| Test & Monitoring | k6 · Grafana |
+
 
 </details>
 
